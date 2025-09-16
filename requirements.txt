@@ -1,0 +1,12 @@
+# ------------------------
+# requirements.txt (use this exact set or newer compatibles)
+# ------------------------
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.1
+openai>=1.40.0
+python-multipart==0.0.9
+requests>=2.32.3
+# Only if you use WhatsApp via Twilio
+# twilio==9.2.3
