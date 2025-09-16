@@ -9,7 +9,7 @@ from app.config.constants import *
 from app.pydantic_schemas import *
 
 CRITICAL_KEYWORDS = [
-    r"severe pain",
+    r"severe pain", 
     r"numbness",
     r"loss of sensation",
     r"open fracture",
@@ -104,7 +104,7 @@ def build_actions(is_critical: bool, user_message: str = "") -> List[Action]:
 
     # Get WhatsApp number from environment variable
     import os
-    whatsapp_number = os.getenv("WHATSAPP_NUMBER", "1234567890")
+    whatsapp_number = os.getenv("NEXT_PUBLIC_WHATSAPP_NUMBER")
     
     # Build WhatsApp URLs with consistent number
     clinic_whatsapp = f"https://wa.me/{whatsapp_number}?text=Hello, I need orthopedic consultation"
